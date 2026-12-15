@@ -15,7 +15,7 @@ export const PROJECTS: readonly Project[] = [
     summary:
       'A voxel town in three.js that doubles as a playable CV: every house on the high street is one of my projects.',
     detail:
-      'Each stone house carries a painted shop sign and, inside, a screenshot gallery, the project’s stack and a live preview. The Shack is where to find out who runs the place, and out on the plain a camp of astronomers wheels out a telescope after dark. The named townsfolk keep their own schedules, get hungry and tired, and head for the fruit stall or the nearest bench. The lamps come on at dusk, and pressing Space twice moves you in so you can walk the streets yourself.',
+      'Each stone house carries a painted shop sign and, inside, a screenshot gallery, the project’s stack and a live preview. Home Sweet Home is where to find out who runs the place, and out on the plain the Satellite Office’s astronomers wheel out a telescope after dark. The named townsfolk keep their own schedules, get hungry and tired, and head for the fruit stall or the nearest bench. The lamps come on at dusk, and pressing Space twice moves you in so you can walk the streets yourself.',
     stack: ['typescript', 'threejs', 'vite'],
     live: 'https://town.aidenbradwell.com',
     image: {
