@@ -1,7 +1,7 @@
 import type { Project, ProjectGroup } from './types'
 
 /**
- * Eight, curated. The older work is undergraduate coursework and is presented as
+ * Nine, curated. The older work is undergraduate coursework and is presented as
  * such: real dates, real repositories, and no inflation. Where a project leans
  * on someone else's model or library, `credit` says so on the card rather than
  * in a footnote nobody reads.
@@ -15,7 +15,7 @@ export const PROJECTS: readonly Project[] = [
     summary:
       'A voxel town in three.js that doubles as a playable CV: every house on the high street is one of my projects.',
     detail:
-      'Each stone house carries a painted shop sign and, inside, a screenshot gallery, the project’s stack and a live preview. The Shack is where to find out who runs the place. Sixteen named townsfolk keep their own schedules, get hungry and tired, and head for the fruit stall or the nearest bench. The lamps come on at dusk, and pressing Space twice moves you in so you can walk the streets yourself.',
+      'Each stone house carries a painted shop sign and, inside, a screenshot gallery, the project’s stack and a live preview. The Shack is where to find out who runs the place, and out on the plain a camp of astronomers wheels out a telescope after dark. The named townsfolk keep their own schedules, get hungry and tired, and head for the fruit stall or the nearest bench. The lamps come on at dusk, and pressing Space twice moves you in so you can walk the streets yourself.',
     stack: ['typescript', 'threejs', 'vite'],
     live: 'https://town.aidenbradwell.com',
     image: {
@@ -50,20 +50,38 @@ export const PROJECTS: readonly Project[] = [
     featured: true,
   },
   {
-    slug: 'llm-seo-toolbox',
-    name: 'LLM SEO Toolbox',
+    slug: 'citara',
+    name: 'Citara',
+    year: 2026,
+    group: 'modern-work',
+    summary: 'Shows whether AI engines can read a site, and whether they recommend it.',
+    detail:
+      'People now ask AI engines which firm to hire. Citara asks those engines the questions a firm’s clients ask and shows where the firm turns up in the answers, then audits whether the site is readable to the crawlers behind them: up to 15 pages and 49 checks across llms.txt, RFC 9309 access rules, static HTML and schema.org, each miss with a fix. Tracked sites keep a score history, so you know when you pass a competitor and when one passes you. It grew out of LLMReady, an open auditor that only covered readability.',
+    stack: ['typescript', 'react', 'postgresql'],
+    live: 'https://citara.co.uk',
+    image: {
+      src: '/images/projects/llm-seo-toolbox.jpg',
+      alt: 'The landing page from before the rename, when Citara was LLMReady, with a URL field beside a sample audit of nextjs.org/docs',
+      width: 1200,
+      height: 750,
+    },
+    featured: true,
+  },
+  {
+    slug: 'equation-converter',
+    name: 'Equation Converter',
     year: 2026,
     group: 'modern-work',
     summary:
-      'An open-source auditor that rates how readable a URL is for large language models.',
+      'Type maths the way you would in Desmos and get a function to paste into Python, TypeScript, Go, Rust or Java.',
     detail:
-      'Paste a URL and it classifies the site, then runs twenty checks against the initial HTML response: llms.txt, RFC 9309 robots rules for crawlers like GPTBot and ClaudeBot, static signal-to-noise and the schema.org types that kind of site should carry. Each miss comes back with a score, a letter grade and the exact line that would fix it. No accounts, no cookies, and the audit is also available as a JSON API.',
-    stack: ['typescript', 'react'],
-    live: 'https://llm.aidenbradwell.com',
-    repo: 'https://github.com/ABradwell/llm-seo-toolbox',
+      'Built for space work. A visual editor typesets as you type, graphs one-variable functions and generates a standalone function in five languages, each one compiled and checked against a reference evaluator in the tests. Below it sits a science notebook of 110 equations, from kinematics and orbital mechanics to rocket propulsion and reentry, each with worked example values. A second page is a satellite tracking helper: it walks a ground station’s pipeline from a TLE or OMM record to azimuth, elevation, pass length and Doppler, with an animated diagram for each of its 24 equations. It installs as an app and works offline.',
+    stack: ['typescript', 'python', 'go', 'java'],
+    live: 'https://quick-equation-generator.vercel.app',
+    repo: 'https://github.com/ABradwell/quick-equation-generator',
     image: {
-      src: '/images/projects/llm-seo-toolbox.jpg',
-      alt: 'The LLM SEO Toolbox homepage, with a URL field beside a sample audit of nextjs.org/docs',
+      src: '/images/projects/equation-converter.jpg',
+      alt: 'The Equation Converter with f(x) = x² + 2x + 1 typed in the visual editor, the generated Python function and its graph, on a starfield background',
       width: 1200,
       height: 750,
     },
@@ -198,9 +216,10 @@ export const PROJECT_GROUPS: readonly ProjectGroup[] = [
  */
 const STAGE: readonly string[] = [
   'bradwell-applications',
+  'equation-converter',
   'bradwell-music',
   'staniland-audio',
-  'llm-seo-toolbox',
+  'citara',
   'number-recognition',
   'hand-tracker',
 ]
