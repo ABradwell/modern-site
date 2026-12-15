@@ -77,7 +77,7 @@ export const PROJECTS: readonly Project[] = [
     detail:
       'Built for space work. A visual editor typesets as you type, graphs one-variable functions and generates a standalone function in five languages, each one compiled and checked against a reference evaluator in the tests. Below it sits a science notebook of 110 equations, from kinematics and orbital mechanics to rocket propulsion and reentry, each with worked example values. A second page is a satellite tracking helper: it walks a ground station’s pipeline from a TLE or OMM record to azimuth, elevation, pass length and Doppler, with an animated diagram for each of its 24 equations. It installs as an app and works offline.',
     stack: ['typescript', 'python', 'go', 'java'],
-    live: 'https://quick-equation-generator.vercel.app',
+    live: 'https://math.aidenbradwell.com',
     repo: 'https://github.com/ABradwell/quick-equation-generator',
     image: {
       src: '/images/projects/equation-converter.jpg',
